@@ -1,0 +1,20 @@
+stackHandler.Main -> stackHandler.Main:
+    void <init>() -> <init>
+    void main(java.lang.String[]) -> main
+umg.edu.gt.data_structure.stack.impl.SymbolValidator -> a.a.a.a.a.a.a:
+    void <init>() -> <init>
+    boolean isBalanced(java.lang.String) -> a
+umg.edu.gt.data_structure.stack.manual.Node -> a.a.a.a.a.b.a:
+    java.lang.Object value -> a
+    umg.edu.gt.data_structure.stack.manual.Node next -> b
+    void <init>(java.lang.Object) -> <init>
+umg.edu.gt.data_structure.stack.manual.StackLinked -> a.a.a.a.a.b.b:
+    umg.edu.gt.data_structure.stack.manual.Node top -> a
+    int count -> b
+    void <init>() -> <init>
+    boolean isEmpty() -> e
+    void push(java.lang.Object) -> a
+    java.lang.Object pop() -> a
+    java.lang.Object peek() -> b
+    int size() -> c
+    int getCount() -> d

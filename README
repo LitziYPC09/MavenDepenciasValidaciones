@@ -1,0 +1,69 @@
+#  StackHandler – Proyecto No. 2
+
+##  Descripción
+
+StackHandler es una aplicación en Java que implementa una estructura de datos tipo **Stack (Pila)** utilizando una librería externa (`umg.edu.gt.data-structure.stack`).
+
+El proyecto permite generar:
+-  JAR normal
+-  JAR ofuscado (usando ProGuard con perfil Maven)
+
+---
+
+##  Tecnologías
+
+- Java 17  
+- Maven  
+- ProGuard  
+
+---
+
+## Compilación
+
+###  Generar JAR normal
+
+```bash
+mvn clean package
+```
+
+Genera:
+
+```
+target/stackHandler-0.0.1-SNAPSHOT.jar
+```
+
+---
+
+###  Generar JAR ofuscado
+
+```bash
+mvn clean package -Pobfuscate
+```
+
+Genera:
+
+```
+target/stackHandler-0.0.1-SNAPSHOT-obf.jar
+```
+
+---
+
+##  Ejecución
+
+```bash
+java -jar target/stackHandler-0.0.1-SNAPSHOT.jar
+```
+
+o
+
+```bash
+java -jar target/stackHandler-0.0.1-SNAPSHOT-obf.jar
+```
+
+Ambos JAR funcionan de la misma manera.
+
+---
+
+##  Ofuscación
+
+La ofuscación modifica internamente el codigo compilado o empaquetado en el JAR (renombrando clases y métodos) para dificultar la ingeniería inversa, sin alterar el comportamiento del programa.
